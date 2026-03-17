@@ -1,0 +1,11 @@
+streamlit
+numpy
+matplotlib
+pandas
+
+# Quantum (Qiskit)
+qiskit
+qiskit-aer
+
+# Optional (better visuals for Qiskit)
+pylatexenc
